@@ -2,7 +2,7 @@
 
 **Analista de Dados | Analista de BI | Analista de Negócios** — Rio de Janeiro, RJ
 
-Profissional com **+8 anos de experiência** em Operações, CX e análise de indicadores (**KPI, NPS, CSAT, SLA**) em empresas como **Stone Pagamentos**, **Wine It**, **Menthor Investimentos** e **Sebrae**. Uno vivência real de negócio e comunicação executiva (formação em Jornalismo) com **Power BI, SQL (BigQuery / DuckDB) e Python** para transformar dados operacionais em decisões claras de negócios.
+Profissional com **+8 anos de experiência** em Operações, CX e análise de indicadores (**KPI, NPS, CSAT, SLA**) em empresas como **Stone Pagamentos**, **Wine It**, **Menthor Investimentos** e **Sebrae**, além de experiência prévia como **Editor na Editora DOC**. Uno visão de negócio e comunicação executiva com **Power BI, SQL (BigQuery / DuckDB) e Python** para transformar dados operacionais em decisões claras de negócios.
 
 [![Portfólio Web](https://img.shields.io/badge/Portf%C3%B3lio_Web-0F5C43?style=for-the-badge&logo=googlechrome&logoColor=white)](https://renanmpeixoto.github.io)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/repeixoto)
@@ -24,7 +24,7 @@ Profissional com **+8 anos de experiência** em Operações, CX e análise de in
 
 ### 📈 Impacto entregue na carreira
 - **-75%** no tempo de separação de pedidos (`40 → 10 min`) na **Wine It** via reestruturação de inventário e controles em Excel/Google Sheets.
-- **-25%** no volume de chamados multicanal na **Stone Pagamentos** via diagnóstico ponta a ponta de gargalos em CX Ops (Salesforce + indicadores operacionais).
+- **Contribuição para redução de 25%** no volume de chamados multicanal na **Stone Pagamentos** via diagnóstico ponta a ponta de gargalos em CX Ops (Salesforce + indicadores operacionais).
 - **+18%** na adesão de empreendedores MEI a programas de capacitação no **Sebrae** com revisão de funil e padronização de bases.
 
 ---
@@ -33,20 +33,19 @@ Profissional com **+8 anos de experiência** em Operações, CX e análise de in
 
 | Projeto | Foco de Negócio | Stack | Status |
 |---|---|---|---|
-| [**Resiliência Urbana e Manejo Arbóreo no RJ**](https://github.com/RenanMPeixoto/resiliencia-arvore-rio) | Diagnóstico de SLA (237d na Zona Sul), governança GIGO, teste de hipótese refutado e plano prescritivo (CAMS) com dados reais do 1746 | `SQL (BigQuery)` `Python` `Pandas` `Seaborn` | ✅ Publicado |
+| [**Poda de árvores no Rio: atender mais rápido significou ter menos quedas?**](https://github.com/RenanMPeixoto/resiliencia-arvore-rio) | Diagnóstico de SLA (237d na Zona Sul), qualidade de dados e análise de quedas no vendaval de julho/2026 com dados reais do 1746 | `SQL (BigQuery)` `Python` `Pandas` `Seaborn` | ✅ Publicado |
 | [**Operações & E-commerce BR (Olist): Logística, NPS e Recompra**](https://github.com/RenanMPeixoto/olist-logistica-cx-bi) | Cruzamento de atraso logístico, frete, avaliações (estrelas/NPS) e recompra real (`customer_unique_id`) em Star Schema + Power BI | `SQL (DuckDB)` `Power BI` `DAX` `Star Schema` | 🚧 Em desenvolvimento |
-| **Análise de Retenção (Coorte), Churn & Impacto Financeiro** | Diagnóstico de perda de clientes e quantificação em R$ de alavancas de retenção | `SQL` `Python` `Estatística` | 🗓️ Planejado |
 
 ---
 
-### 📊 Destaque Visual — Case #1: Resiliência Urbana no Rio de Janeiro
+### 📊 Destaque Visual — Case #1: Poda de Árvores no Rio de Janeiro
 
-> Investigação com dados reais do canal **1746 (Data.Rio via BigQuery)** demonstrando por que velocidade operacional (SLA) não mitiga riscos climáticos extremos — identificando o gargalo crítico de **237 dias na Zona Sul (AP 2)** e refutando a hipótese de proteção por SLA rápido na Zona Oeste.
+> Investigação com dados reais do canal **1746 (Data.Rio via BigQuery)** mapeando o gargalo crítico de **237 dias na Zona Sul (AP 2)** e mostrando que o estudo **não encontrou evidência** de que atender mais rápido (SLA de 6 dias na Zona Oeste) reduza o volume absoluto de quedas em vendavais extremos — apontando também a limitação de dados sem normalização por área, densidade arbórea e intensidade local do vento.
 
 <p align="center">
   <a href="https://github.com/RenanMPeixoto/resiliencia-arvore-rio">
-    <img src="https://raw.githubusercontent.com/RenanMPeixoto/resiliencia-arvore-rio/main/outputs/fig1_gargalo_sla_zona_sul.png" width="820" alt="Gargalo de SLA Mediano na Zona Sul — Projeto Resiliência Urbana no RJ" />
+    <img src="https://raw.githubusercontent.com/RenanMPeixoto/resiliencia-arvore-rio/main/outputs/fig1_gargalo_sla_zona_sul.png" width="820" alt="Gargalo de SLA Mediano na Zona Sul — Poda de Árvores no Rio de Janeiro" />
   </a>
 </p>
 
-👉 [**Ver análise completa, queries SQL e recomendações (CAMS)**](https://github.com/RenanMPeixoto/resiliencia-arvore-rio) &nbsp;|&nbsp; 🌐 [**Abrir Portfólio Web (PT / EN)**](https://renanmpeixoto.github.io)
+👉 [**Ver análise completa, queries SQL e recomendações**](https://github.com/RenanMPeixoto/resiliencia-arvore-rio) &nbsp;|&nbsp; 🌐 [**Abrir Portfólio Web (PT / EN)**](https://renanmpeixoto.github.io)
